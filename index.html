@@ -338,6 +338,18 @@ if(z){sel=z.id;renderNav();go(z);}
 });
 
 draw();renderNav();chips();tick();
+  (function(){
+  var old=showStory;
+  showStory=function(s){
+    old(s);
+    if(s==='s3'){
+      var d=document.getElementById('story');
+      if(d && !document.getElementById('testlink')){
+        d.insertAdjacentHTML('beforeend','<p style="text-align:center;margin:14px 0 0 0"><a id="testlink" href="https://docs.google.com/forms/d/e/1FAIpQLScvGSvTRo4fxh404oa7AfwLx8XDHmT8lPRfwxVcQgK97SgIxA/viewform" target="_blank" rel="noopener" style="display:inline-block;background:#f5a623;color:#111;font-weight:bold;padding:12px 22px;border-radius:6px;text-decoration:none;"><b>Пройти тестирование</b></a></p>');
+      }
+    }
+  };
+})();
 </script>
 </body>
 </html>
